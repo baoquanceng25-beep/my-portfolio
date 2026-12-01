@@ -211,6 +211,18 @@ export const EXPERIENCE: Experience[] = [
     ],
     skills: [SkillNames.POSTER, SkillNames.EVENT, SkillNames.WRITING],
   },
+  {
+    id: 5,
+    periods: [{ start: "Mar 2025", end: "Jun 2026" }],
+    title: "组长 / 成员",
+    company: "龙图爱幼读书会（龙岗图书馆 · 公益绘本表演）",
+    description: [
+      "参与 5 场公益绘本表演，将绘本故事改编为人物演绎形式，在龙岗图书馆面向每场 20–30 名儿童现场呈现。",
+      "2 次担任 6 人小组组长，牵头组织分工、绘本改编策划与活动流程安排。",
+      "结合儿童理解特点调整绘本情节与台词，增强故事的互动性与现场感染力。",
+    ],
+    skills: [SkillNames.EVENT, SkillNames.INTERACTIVE, SkillNames.WRITING],
+  },
 ];
 
 export const themeDisclaimers = {
