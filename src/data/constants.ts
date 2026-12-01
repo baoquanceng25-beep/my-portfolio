@@ -155,7 +155,7 @@ export type Experience = {
 export const EXPERIENCE: Experience[] = [
   {
     id: 1,
-    periods: [{ start: "Jul 2026", end: "Aug 2026" }],
+    periods: [{ start: "Jun 2026", end: "Aug 2026" }],
     title: "课程助理",
     company: "哈获思教育科技有限公司",
     description: [
@@ -189,7 +189,7 @@ export const EXPERIENCE: Experience[] = [
   },
   {
     id: 3,
-    periods: [{ start: "Dec 2025", end: "Jan 2026" }],
+    periods: [{ start: "Nov 2025", end: "Jan 2026" }],
     title: "见习副班",
     company: "深圳保利上城幼儿园",
     description: [
