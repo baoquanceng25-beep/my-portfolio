@@ -32,7 +32,7 @@ const config = {
   },
   portfoliosHere: "https://github.com/baoquanceng25-beep",
   social: {
-    twitter: "https://x.com/olloll1234",
+    twitter: "",
     linkedin: "",
     instagram: "",
     facebook: "",
