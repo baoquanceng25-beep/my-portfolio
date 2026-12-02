@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 import Link from "next/link";
 import React, { useState } from "react";
 import { Button } from "../ui/button";
-import { File } from "lucide-react";
+import { File, X } from "lucide-react";
 import {
   Tooltip,
   TooltipContent,
@@ -147,13 +147,20 @@ const HeroSection = () => {
       </div>
           {showWechat && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60"
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-black/60"
           onClick={() => setShowWechat(false)}
         >
           <div
-            className="rounded-2xl bg-white p-4 text-center shadow-xl"
+            className="relative rounded-2xl bg-white p-4 text-center shadow-xl"
             onClick={(e) => e.stopPropagation()}
           >
+            <button
+              onClick={() => setShowWechat(false)}
+              aria-label="关闭"
+              className="absolute right-2 top-2 flex h-7 w-7 items-center justify-center rounded-full bg-zinc-100 text-zinc-500"
+            >
+              <X size={16} />
+            </button>
             <img
               src="/wechat-qr.png"
               alt="微信二维码"
