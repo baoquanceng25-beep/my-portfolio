@@ -223,6 +223,28 @@ export const EXPERIENCE: Experience[] = [
     ],
     skills: [SkillNames.EVENT, SkillNames.INTERACTIVE, SkillNames.WRITING],
   },
+  {
+    id: 6,
+    periods: [{ start: "Mar 2025", end: "Jun 2025" }],
+    title: "流程策划协助",
+    company: "深圳信息职业技术大学校运会",
+    description: [
+      "参与全校校运会流程策划，负责现场协调与物料准备两个环节。",
+      "与学长及团队成员协作，保障活动按流程顺利进行。",
+    ],
+    skills: [SkillNames.EVENT],
+  },
+  {
+    id: 7,
+    periods: [{ start: "Mar 2025", end: "Jun 2026" }],
+    title: "活动宣传",
+    company: "学院官方微信公众号",
+    description: [
+      "负责 3 次学院活动的宣传推广，在学院微信公众号发布活动推文。",
+      "将活动通知转发至各班级微信群，做好活动预热与信息触达。",
+    ],
+    skills: [SkillNames.WRITING, SkillNames.USERS],
+  },
 ];
 
 export const themeDisclaimers = {
