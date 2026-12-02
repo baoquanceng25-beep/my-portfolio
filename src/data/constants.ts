@@ -191,7 +191,7 @@ export const EXPERIENCE: Experience[] = [
     id: 3,
     periods: [{ start: "Nov 2025", end: "Jan 2026" }],
     title: "见习副班",
-    company: "深圳保利上城幼儿园",
+    company: "北理莫斯科大学附属幼儿园",
     description: [
       "协助设计大班趣味教学活动并落地任务式课堂。",
       "负责 45 名幼儿的日常活动引导与行为观察记录。",
