@@ -1,8 +1,10 @@
+"use client";
+
 import { cn } from "@/lib/utils";
 import Link from "next/link";
-import React from "react";
+import React, { useState } from "react";
 import { Button } from "../ui/button";
-import { File, Github, Linkedin } from "lucide-react";
+import { File } from "lucide-react";
 import {
   Tooltip,
   TooltipContent,
@@ -11,7 +13,7 @@ import {
 import { usePreloader } from "../preloader";
 import { BlurIn, BoxReveal } from "../reveal-animations";
 import ScrollDownIcon from "../scroll-down-icon";
-import { SiGithub, SiLinkedin, SiX } from "react-icons/si";
+import { SiGithub, SiWechat } from "react-icons/si";
 import { config } from "@/data/config";
 
 import SectionWrapper from "../ui/section-wrapper";
@@ -29,6 +31,7 @@ const Box = ({ animate, delay, children }: { animate: boolean; delay: number; ch
 
 const HeroSection = () => {
   const { isLoading } = usePreloader();
+  const [showWechat, setShowWechat] = useState(false);
 
   return (
     <SectionWrapper id="hero" className={cn("relative w-full h-screen")}>
@@ -116,14 +119,13 @@ const HeroSection = () => {
                   </TooltipContent>
                 </Tooltip>
                 <div className="flex items-center h-full gap-2">
-                  <Link
-                    href={config.social.twitter}
-                    target="_blank"
+                  <Button
+                    variant={"outline"}
+                    onClick={() => setShowWechat(true)}
+                    aria-label="微信"
                   >
-                    <Button variant={"outline"}>
-                      <SiX size={24} />
-                    </Button>
-                  </Link>
+                    <SiWechat size={24} />
+                  </Button>
                   <Link
                     href={config.social.github}
                     target="_blank"
@@ -131,15 +133,6 @@ const HeroSection = () => {
                   >
                     <Button variant={"outline"}>
                       <SiGithub size={24} />
-                    </Button>
-                  </Link>
-                  <Link
-                    href={config.social.linkedin}
-                    target="_blank"
-                    className="cursor-can-hover"
-                  >
-                    <Button variant={"outline"}>
-                      <SiLinkedin size={24} />
                     </Button>
                   </Link>
                 </div>
@@ -152,6 +145,24 @@ const HeroSection = () => {
       <div className="absolute bottom-10 left-[50%] translate-x-[-50%]">
         <ScrollDownIcon />
       </div>
+          {showWechat && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60"
+          onClick={() => setShowWechat(false)}
+        >
+          <div
+            className="rounded-2xl bg-white p-4 text-center shadow-xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <img
+              src="/wechat-qr.png"
+              alt="微信二维码"
+              className="h-56 w-56 object-contain"
+            />
+            <p className="mt-2 text-sm text-zinc-600">微信扫一扫，加我好友</p>
+          </div>
+        </div>
+      )}
     </SectionWrapper>
   );
 };
